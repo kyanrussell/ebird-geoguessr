@@ -723,7 +723,12 @@ export default function EBirdGeoGuessr() {
                 <>
                   <Marker position={[actualLat, actualLng]} icon={actualIcon} />
                   <Polyline
-                    positions={[guess, [actualLat, actualLng]]}
+                    positions={(() => {
+                      let lng2 = actualLng;
+                      if (guess.lng - lng2 > 180) lng2 += 360;
+                      else if (guess.lng - lng2 < -180) lng2 -= 360;
+                      return [guess, [actualLat, lng2]];
+                    })()}
                     pathOptions={{ color: "red", weight: 2, dashArray: "6 4" }}
                   />
                   <FitBounds guess={guess} actual={[actualLat, actualLng]} />
