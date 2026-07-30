@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ebird-geoguessr/static/css/main.2e662a65.css",
+    "main.js": "/ebird-geoguessr/static/js/main.8fc11efc.js",
+    "index.html": "/ebird-geoguessr/index.html",
+    "main.2e662a65.css.map": "/ebird-geoguessr/static/css/main.2e662a65.css.map",
+    "main.8fc11efc.js.map": "/ebird-geoguessr/static/js/main.8fc11efc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2e662a65.css",
+    "static/js/main.8fc11efc.js"
+  ]
+}
